@@ -212,7 +212,7 @@ export default function AdminDashboardPage() {
                             {[
                                 { label: 'Portal Version', value: 'v1.0.0' },
                                 { label: 'Environment', value: 'Production' },
-                                { label: 'Association', value: 'OGBA' },
+                                { label: 'Association', value: 'OBBA' },
                                 { label: 'Year', value: new Date().getFullYear().toString() },
                             ].map(({ label, value }) => (
                                 <div key={label} className="flex items-center justify-between py-2 border-b border-slate-50 dark:border-slate-800 last:border-0">

@@ -9,8 +9,8 @@ import { ToastProvider } from "@/context/ToastContext";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "OGBA Royal Ambassadors Portal",
-  description: "Official portal for the OGBA Royal Ambassadors Association",
+  title: "OBBA Royal Ambassadors Portal",
+  description: "Official portal for the OBBA Royal Ambassadors Association",
 };
 
 export default function RootLayout({

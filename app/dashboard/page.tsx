@@ -25,7 +25,7 @@ const StudentPortal = () => {
               Welcome to your dashboard
             </h1>
             <p className="text-xl text-slate-500 dark:text-slate-400">
-              Royal Ambassadors of Ogbomoso Goshen Baptist Association Student Portal
+              Royal Ambassadors of Ogbomoso Baptist Berea Association Student Portal
             </p>
           </div>
           

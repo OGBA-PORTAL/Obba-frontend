@@ -32,10 +32,10 @@ export const Navbar = () => {
                 {/* Brand */}
                 <div className="flex items-center gap-3">
                     <div className="relative w-10 h-10 rounded-full overflow-hidden border-2 border-yellow-400/50 shadow-[0_0_15px_rgba(250,204,21,0.3)]">
-                        <Image src={logo} alt="RA OGBA Logo" fill className="object-cover" />
+                        <Image src={logo} alt="RA OBBA Logo" fill className="object-cover" />
                     </div>
                     <h2 className="text-xl font-bold tracking-tight text-white drop-shadow-md">
-                        RA <span className="text-yellow-400">OGBA</span>
+                        RA <span className="text-yellow-400">OBBA</span>
                     </h2>
                 </div>
 

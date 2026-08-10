@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the frontend application for the Royal Ambassadors Examination & Management Portal for Ogbomoso Goshen Baptist Association (OGBA).
+This repository contains the frontend application for the Royal Ambassadors Examination & Management Portal for Ogbomoso Baptist Berea Association (OBBA).
 
 The frontend is built with Next.js and serves as the user interface for:
 
@@ -324,7 +324,7 @@ npm run dev
 
 This project is owned by:
 
-- Ogbomoso Goshen Baptist Association (OGBA)
+- Ogbomoso Baptist Berea Association (OBBA)
 - Royal Ambassadors Leadership
 
 Technical stewardship is delegated to approved developers.
